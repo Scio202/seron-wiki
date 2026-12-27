@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Flag of Seronia: three horizontal stripes of blue, green and beige-yellow">
+  <title>Flag of Seronia</title>
+  <!-- Three equal horizontal stripes (C-19): Mediterranean blue / re-greened land green / Sahara beige-yellow.
+       Colours are a proposal only: canon fixes the stripes and their meanings, not hex values (PROMPTS.tsv GAP). -->
+  <rect width="1200" height="800" fill="#D9B45B"/>
+  <rect width="1200" height="266.67" fill="#1B4F9C"/>
+  <rect y="266.67" width="1200" height="266.67" fill="#2E7D4F"/>
+  <rect y="533.33" width="1200" height="266.67" fill="#D9B45B"/>
+</svg>
